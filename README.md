@@ -1,6 +1,6 @@
-# ScopeSnap
+# BriefFence
 
-ScopeSnap turns client requests into clear project scopes, line-item quotes and approval-ready proposals.
+BriefFence turns client requests into clear project scopes, line-item quotes and approval-ready proposals.
 
 ## MVP features
 - Live proposal preview
